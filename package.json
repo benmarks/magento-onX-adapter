@@ -1,0 +1,51 @@
+{
+  "name": "@benmarks/magento-onx-adapter",
+  "version": "0.2.0",
+  "description": "Commerce Operations Foundation adapter for Magento 2 / Adobe Commerce",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "cof",
+    "onx",
+    "magento",
+    "adobe-commerce",
+    "fulfillment",
+    "adapter",
+    "mcp"
+  ],
+  "author": "Ben Marks",
+  "license": "MIT",
+  "dependencies": {
+    "@cof-org/mcp": "^0.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "typescript": "^5.3.3",
+    "vitest": "^3.2.4",
+    "@eslint/js": "^9.8.0",
+    "eslint": "^9.8.0",
+    "typescript-eslint": "^8.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
