@@ -72,6 +72,7 @@ export class MagentoFulfillmentAdapter implements IFulfillmentAdapter {
     this.returnService = new ReturnService(this.client, ns, currency);
   }
 
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   async initialize(_config: AdapterConfig): Promise<void> {
     // COF server may pass runtime config — no-op for now
   }
